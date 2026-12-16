@@ -190,7 +190,7 @@ April 13-14, 2026
 
 ## License
 
-This project is released for academic research purposes. Please cite our paper if you use this code.
+This project is released for academic research purposes. Please cite our paper if you use this code. https://doi.org/10.21203/rs.3.rs-8999648/v1
 
 ---
 
